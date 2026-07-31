@@ -1,0 +1,7 @@
+interface:
+  display_name: "Obsidian AI Second Brain"
+  short_description: "从插件连接到 PARA 工作流，搭建可维护的 AI 第二大脑"
+  default_prompt: "使用 $obsidian-ai-second-brain 带我从零搭建 Obsidian 与 Codex 联动的知识库。"
+
+policy:
+  allow_implicit_invocation: true
